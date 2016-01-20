@@ -4,13 +4,16 @@ Outlining of goals, support, etc
 # Goal
 The main goal of the Nova Pack is to create a flexible OEM pack that can be used on multiple Windows Operating Systems.  This means we want to be able to use this on legacy systems that have powershell 2.0 and above.  That being said we can modify an ISO and inject this into the Windows install media sources folder to automate the creation of a custom distro of windows.  This is easier to do than Sysprepping an image or modifying the WIM (Windows Install Image).  Also given the ability to use this on multiple Windows Operating Systems we can make one OEM pack to conquer all of them.  That means we don't need to do multiple syspreps of the same install across different versions of windows.
 
+# Custom Distro of Windows
+A custom distro of windows means we are packing software, tweaks, themes, etc.  This makes it possible to customize windows at the same level as a sysprep but save time by saying what OS we want to do things to by using the WMI (Windows Management Instrumentation).
+
 # Nature of OEM Pack
 * Multilingual - The ability to interface powershell to other scripting languages makes this able to switch to python
 * Modular - By having multiple script controllers we can easily add modules to the pack
 * Universal - Given the large amount of Windows Operating Systems supported it is easy to switch Versions or support a large swath of operating systems if necessary
 
 # Additional thoughts on a Smart OEM Pack
-There are certain advantages when using powershell.  The first being access to the WMI (Windows Management Instrumentation) which makes it possible to integrate smart scripting into the OEM pack.  This makes it possible to look for specific versions of windows and tell the pack "Ok only do this for this version, edition, or hardware".
+There are certain advantages when using powershell.  The first being access to the WMI which makes it possible to integrate smart scripting into the OEM pack.  This makes it possible to look for specific versions of windows and tell the pack "Ok only do this for this version, edition, or hardware".
 
 # Support
 * Windows Vista - Windows 10
