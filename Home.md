@@ -13,8 +13,8 @@ The main goal of the Nova Pack is to create a flexible OEM pack that can be used
 A custom distro of windows means we are packing software, tweaks, themes, etc.  This makes it possible to customize windows at the same level as a sysprep but save time by saying what OS we want to do things to by using the WMI (Windows Management Instrumentation).
 
 # Nature of OEM Pack
-* Multilingual - The ability to interface powershell to other scripting languages makes this able to switch to python
-* Modular - By having multiple script controllers we can easily add modules to the pack
+* Multilingual - The ability to interface powershell to other scripting languages by using a multilingual controller (Starter.ps1)
+* Modular - By having multiple script controllers we can easily add modules to the pack (Setup.ps1, Starter.ps1, setupComplete.cmd)
 * Universal - Given the large amount of Windows Operating Systems supported it is easy to switch Versions or support a large swath of operating systems if necessary
 
 # Additional thoughts on a Smart OEM Pack
