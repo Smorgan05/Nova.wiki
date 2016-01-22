@@ -2,7 +2,12 @@
 The main goal of the Nova Pack is to create a flexible OEM pack that can be used on multiple Windows Operating Systems.  This means we want to be able to use this on legacy systems that have powershell 2.0 and above.  That being said we can modify an ISO and inject this into the Windows install media sources folder to automate the creation of a custom distro of windows.  This is easier to do than Sysprepping an image or modifying the WIM (Windows Install Image).  Also given the ability to use this on multiple Windows Operating Systems we can make one OEM pack to conquer all of them.  That means we don't need to do multiple syspreps of the same install across different versions of windows.
 
 # Creation of Custom Distribution
-
+* Grab a ISO editor (ie PowerISO)
+* Download the Nova Pack Release Repository
+* Open a Windows ISO (vista or newer)
+* Navigate to the sources folder
+* Drag the $OEM$ Folder from Nova Pack onto the Image
+* You now have a custom Distribution of Windows
 
 # Custom Distro of Windows
 A custom distro of windows means we are packing software, tweaks, themes, etc.  This makes it possible to customize windows at the same level as a sysprep but save time by saying what OS we want to do things to by using the WMI (Windows Management Instrumentation).
