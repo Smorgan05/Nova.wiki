@@ -9,6 +9,10 @@ The main goal of the Nova Pack is to create a flexible OEM pack that can be used
 * Drag the $OEM$ Folder from Nova Pack onto the Image
 * You now have a custom Distribution of Windows
 
+This is what you should see after your finished:
+
+![Example of Finished Nova ISO on Windows 10](http://www.mediafire.com/convkey/34da/tpq213q7ob9736mzg.jpg)
+
 # Custom Distro of Windows
 A custom distro of windows means we are packing software, tweaks, themes, etc.  This makes it possible to customize windows at the same level as a sysprep but save time by saying what OS we want to do things to by using the WMI (Windows Management Instrumentation).
 
