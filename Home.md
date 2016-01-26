@@ -9,6 +9,8 @@ The main goal of the Nova Pack is to create a flexible OEM pack that can be used
 * Drag the $OEM$ Folder from Nova Pack onto the Image
 * You now have a custom Distribution of Windows
 
+**Note for Vmware Install it is recommended that you do so without automation.  If you have an automated Install the post install will kill Vmware Tools when it starts to install.  You will have to reinstall Vmware Tools afterwards.  This is to prevent the starter from running multiple times.
+
 This is what you should see after your finished:
 
 ![Example of Finished Nova ISO on Windows 10](http://www.mediafire.com/convkey/34da/tpq213q7ob9736mzg.jpg)
