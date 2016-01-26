@@ -13,8 +13,8 @@ This is what you should see after your finished:
 
 ![Example of Finished Nova ISO on Windows 10](http://www.mediafire.com/convkey/34da/tpq213q7ob9736mzg.jpg)
 
-**Note for Vmware Install it is recommended that you do so without automation.  If you have an automated Install the post install will kill Vmware Tools when it starts to install.  You will have to reinstall Vmware Tools afterwards.  This is to prevent the starter from running multiple times.
-
+**Note for Vmware Install it is recommended that you do so without automation.  If you have an automated Install the post install will kill Vmware Tools when it starts to install.  You will have to reinstall Vmware Tools afterwards.  When you do this select the repair option.  This is to prevent the starter from running multiple times.
+ 
 # Custom Distro of Windows
 A custom distro of windows means we are packing software, tweaks, themes, etc.  This makes it possible to customize windows at the same level as a sysprep but save time by saying what OS we want to do things to by using the WMI (Windows Management Instrumentation).
 
