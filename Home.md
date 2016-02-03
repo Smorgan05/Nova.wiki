@@ -2,7 +2,7 @@
 ![Nova running on Windows 8.1](http://www.mediafire.com/convkey/19c4/7xv57m0wbg6dwu0zg.jpg)
 
 # Goal
-The main goal of the Nova Pack is to create a flexible OEM pack that can be used on multiple Windows Operating Systems.  This means we want to be able to use this on legacy systems that have powershell 2.0 and above.  That being said we can modify an ISO and inject this into the Windows install media sources folder to automate the creation of a custom distro of windows.  This is easier to do than Sysprepping an image or modifying the WIM (Windows Install Image).  Also given the ability to use this on multiple Windows Operating Systems we can make one OEM pack to conquer all of them.  That means we don't need to do multiple syspreps of the same install across different versions of windows.
+The main goal of the Nova Pack is to create a flexible OEM pack that can be used on multiple Windows Operating Systems.  This means we want to be able to use this on legacy systems that have powershell 2.0 and above (think Vista and above).  That being said we can modify an ISO and inject this into the Windows install media sources folder to automate the creation of a custom distro of windows.  This is easier to do than Sysprepping an image or modifying the WIM (Windows Install Image).  Also given the ability to use this on multiple Windows Operating Systems we can make one OEM pack to conquer all of them.  That means we don't need to do multiple syspreps of the same install across different versions of windows.  We can also interface different scripting languages to the OS making it easier to customize the OS when it's installed.
 
 # Creation of Custom Distribution
 * Grab a ISO editor (ie PowerISO)
