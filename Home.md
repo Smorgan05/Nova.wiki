@@ -34,3 +34,5 @@ There are certain advantages when using powershell.  The first being access to t
 * Windows Server 2008 - Windows Server 2016
 * Windows Embedded 7 - Windows Embedded 10
 
+# Nova License Agreement
+For the purposes of the coding of the Nova (Original Equipment Manufacturer or OEM) Pack all coding is covered under the GNU General Public License.  To be more precise this coding is given free as it is without any warranty.  Additionally the license is granted to all users with the only caveat being that it not be used in a Business like environment.  This permission must be granted to those who wish to use it in such an environment as not doing so is in violation of the Nova License.  In giving this software I acknowledge that it is given AS-IS meaning I take no responsibility for the damage which may be incurred about the user of this pack or coding.
