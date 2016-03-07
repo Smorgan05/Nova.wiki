@@ -19,7 +19,7 @@ This is what you should see after your finished:
 **Note for Vmware Install it is recommended that you do so without automation.  If you have an automated Install the post install will kill Vmware Tools when it starts to install.  You will have to reinstall Vmware Tools afterwards.  When you do this select the repair option.  This is to prevent the starter from running multiple times.
  
 # Custom Distro of Windows
-A custom distro of windows means we are packing software, tweaks, themes, etc.  This makes it possible to customize windows at the same level as a sysprep but save time by saying what OS we want to do things to by using the WMI (Windows Management Instrumentation).
+A custom distro of windows means we are packing software, tweaks, themes, etc.  This makes it possible to customize windows at the same level as a sysprep but save time by saying what OS we want to do things to by using the WMI (Windows Management Instrumentation).  Additionally we can use python or another programming language to use in parallel with Windows Powershell.
 
 # Nature of OEM Pack
 * Multilingual - The ability to interface powershell to other scripting languages by using a multilingual controller (Starter.ps1)
